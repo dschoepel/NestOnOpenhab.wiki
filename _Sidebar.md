@@ -1,1 +1,0 @@
-Step 1.0 - Register for Device Access
