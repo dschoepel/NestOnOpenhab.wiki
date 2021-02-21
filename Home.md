@@ -41,7 +41,7 @@ The configuration for NestDeviceAccess binding holds a number of parameters/sett
 **Nest Device Access Configuration File Settings**
 | Parameter | Description | Step    |
 | --------- | ----------- | ------- |
-|projectId  | is the Google project provided through the project creation process | [Step 4.0](https://github.com/dschoepel/NestOnOpenhab/blob/main/README.md#step-40---create-a-device-access-project-to-receive-a-project-id) |
+|projectId  | is the Google project provided through the project creation process | [4.0](https://github.com/dschoepel/NestOnOpenhab/blob/main/README.md#step-40---create-a-device-access-project-to-receive-a-project-id) |
 |clientId | is the Google clientId for your application | Step x.0 | 
 | clientSecret | is the Google clientSecret used to fetch the initial and refresh accessTokens | Step x.0 |
 | authorizationToken | is used to authorize your devices with the project and provide the user with a unique refresh and first time access token | Step x.0 |
