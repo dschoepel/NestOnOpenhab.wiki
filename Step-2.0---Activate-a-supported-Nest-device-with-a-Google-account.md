@@ -39,6 +39,7 @@ The instructions are straightforward and require you to do this from your Nest a
 >
 >8. You’re all set. Select Done. 
 
+Now that you have your Nest devices associated with a google account, we can go on to [Step 3.0]() and get set up on the Google Cloud Platform that hosts the SDM API.  
 
 
 
