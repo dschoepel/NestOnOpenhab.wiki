@@ -9,4 +9,4 @@ If you have not already done this, follow the link to the Device Access Console 
 
 Once you have registered you should have access to the Console and see a "card" to create (add) a new project.  So far so good...
 
-![Device Access Console](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Device-Access-Console-1_250.png)
+![Device Access Console](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Device-Access-Console-2.jpg)
