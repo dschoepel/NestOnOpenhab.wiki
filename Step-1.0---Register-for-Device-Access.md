@@ -7,6 +7,8 @@ If you have not already done this, follow the link to the Device Access Console 
 >
 >Register in the Device Access Console, if you haven't already: [Go to the Device Access Console](https://console.nest.google.com/device-access)
 
-Once you have registered you should have access to the Console and see a "card" to create (add) a new project.  So far so good...
+Once you have registered you should have access to the Console and see a "card" to create (add) a new project.  
+
+So far so good...
 
 ![Device Access Console](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Device-Access-Console-2.jpg)
