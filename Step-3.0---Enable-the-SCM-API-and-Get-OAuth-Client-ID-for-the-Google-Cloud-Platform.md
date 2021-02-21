@@ -1,0 +1,1 @@
+## Step 3.0 - Create a Google Cloud Platform (GCP) project to enable the SDM API and get an OAuth 2.0 client ID
