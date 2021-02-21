@@ -1,0 +1,1 @@
+## Step 2.0 - Activate a supported Nest device with a Google account.
