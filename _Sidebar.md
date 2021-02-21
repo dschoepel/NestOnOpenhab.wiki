@@ -1,2 +1,4 @@
 - [Home Page](https://github.com/dschoepel/NestOnOpenhab/wiki) 
+  - [Considerations](https://github.com/dschoepel/NestOnOpenhab/wiki#considerations-the-google-sdm-api-with-nest-device-access-binding)
+  - [Step By Step]()
 - [Step 1.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-1.0---Register-for-Device-Access#step-10---register-for-device-access) - Register for Device Access Program
