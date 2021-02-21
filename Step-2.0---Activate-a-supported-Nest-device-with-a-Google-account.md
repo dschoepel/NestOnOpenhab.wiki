@@ -1,12 +1,12 @@
 ## Step 2.0 - Activate a supported Nest device with a Google account
 
-If you have not already migrated your Nest account to Google, now is the time to do that... 
+If you have already migrated your Nest account to Google, you can skip to [Step 3.0](), otherwise, now is the time to do that...  
 
 In order to use the SDM API, you will need to enable access to each of your supported devices.  If you are currently using the [OpenHAB Nest Binding](https://www.openhab.org/addons/bindings/nest/) and **"Works With Nest"** to connect your devices to openHAB, you would need to leave the "Works With Nest" developer program and migrate your Nest account to a Google account (i.e. your devices to the Google account). _Once you migrate accounts, this cannot be un-done!_
 
 Information on migrating your Nest account can be found here - [FAQs about accounts for the Nest app](https://support.google.com/googlenest/answer/9297676?co=GENIE.Platform%3DiOS&hl=en&oco=0#accountmigration&accountmigration1&#accountmigration2&#accountmigration3&zippy=%2Chow-do-i-migrate-my-account).  Look for the FAQ titled "Migrating your Nest Account to a Google Account" and expand the FAQ to find the sub-topic titled "How do I migrate my account?"
 
-<p style="font-size:8p">The instructions are straightforward and require you to do this from your Nest account.  This worked best for me when I signed in to my account on my Computer via a web browser here [https://home.nest.com/](https://home.nest.com/) and completed the steps below which you can also find at the link for the FAQ:</p>
+The instructions are straightforward and require you to do this from your Nest account.  This worked best for me when I signed in to my account on my Computer via a web browser here [https://home.nest.com/](https://home.nest.com/) and completed the steps below which you can also find at the link for the FAQ:
 
 **[Google Nest Help:](https://support.google.com/googlenest/answer/9297676?co=GENIE.Platform%3DiOS&hl=en&oco=0#accountmigration&accountmigration1&#accountmigration2&#accountmigration3&zippy=%2Chow-do-i-migrate-my-account) Migrating your Nest Account to a Google Account - How do I migrate my account?**
 
