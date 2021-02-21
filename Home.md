@@ -43,3 +43,10 @@ The configuration for NestDeviceAccess binding holds a number of parameters/sett
 | --------- | ----------- | ---- |
 |projectId  | is the Google project provided through the project creation process | [Step 4.0](https://github.com/dschoepel/NestOnOpenhab/blob/main/README.md#step-40---create-a-device-access-project-to-receive-a-project-id) |
 |clientId | is the Google clientId for your application | Step x.0 | 
+| clientSecret | is the Google clientSecret used to fetch the initial and refresh accessTokens | Step x.0 |
+| authorizationToken | is used to authorize your devices with the project and provide the user with a unique refresh and first time access token | Step x.0 |
+| refreshToken | is used to get accessTokens from the application | Step x.0 |
+| serviceAccountPath | is the information that is used to get pubsub information. The contents of the file are made and downloaded from the Google IAM Console | Step x.0 |
+| subscriptionId | for the PubSub that was enabled. This is a named value when creating the pubsub subscription | Step x.0 |
+| pubsubProjectId | is the project identifier that was provided to you when creating the pubsub. ex nest-XXXXXXXXXX | Step x.0 |
+
