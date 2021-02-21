@@ -1,11 +1,19 @@
 ## Step 3.0 - Enable the SDM API & Get OAuth Client ID
 
-Access to the SDM API is provided through Google Cloud Platform. To enable the API and authorize a Google account with a supported Nest device, you'll need a Google Cloud Platform (GPC) project.  
+Access to the SDM API is provided through the Google Cloud Platform. To enable the API and authorize a Google account with a supported Nest device, you'll need a Google Cloud Platform (GPC) project.  
 
 >**Note:** The project created here is different than the one you will create in Step 4.0; it is needed to utilize the Google Cloud Platform and the SDM API.
 
 If your going through this for the first time, you should go to the Device Access-> Quick Start Guide -> [1. Get Started](https://developers.google.com/nest/device-access/get-started) page, scroll down until you see the **Enable the API and get an OAuth 2.0 Client ID** button in the "Set Up Google Cloud Platform" section.
 
-Once you click on the button, a set of prompts will be displayed for you to provide the information needed to enable the API and create your ID.  Assuming this is your first time and you don't have any Google Cloud Projects defined, 
+| Example Screen Shot | Step Instruction |
+| ------------------- | ---------------- |
+| ![Enable](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Enable-SCM-API-00.png) | 1. Once you click on the button, a set of prompts will be displayed for you to provide the information needed to enable the API and create your ID. <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> |
+| ![Enable](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Enable-SCM-API-01.png) | 2. Assuming this is your first time and you don't have any Google Cloud Projects defined, you will want to select the _+ Create a new project_ option which will bring up the next screen asking you to specify a new project name. <br> <br><br><br><br> |
+![Enable](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Enable-SCM-API-02.png) | 3. You can provide any name that makes sense to you or use the name I specified in this example (i.e. NestDeviceAccess) and click NEXT... <br> <br> <br> <br> |
+| ![Enable](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Enable-SCM-API-03.png) | 4. Enter a Name for your OAuth client screen that makes sense for what your giving access to.  You can make up any description you would like, it can always be changed later, or use the one I used in this example and click NEXT...  <br> <br> <br> <br> <br> <br>|
+| ![Enable](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Enable-SCM-API-04.png) | 5. Select or type the details exactly as they are shown in the screen shot. <br> <br> &nbsp; &nbsp; &#9726; When it asks "Where are you calling from?", select **Web Server**. <br>  &nbsp; &nbsp; &#9726; Enter _https://www.google.com_ as the value for **Authorized redirect URIs**. <br> <br> Click CREATE to accept these entries and display your new client ID information. <br><br> <br><br> <br> |
+| ![Enable](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Enable-SCM-API-05.png) | 6. **Do Not** close this screen until you have done these three (3) things... <br>  &nbsp; &nbsp; **i.** Download the json formatted file with your OAuth credentials <br>  &nbsp; &nbsp; **ii.** Save your Client Secret copying it to the clipboard by clicking on the &#x2398; symbol and pasting in the same text file <br> &nbsp; &nbsp; **iii.** Save your Client ID copying it to the clipboard by clicking on the &#x2398; symbol and pasting in a text file  |
 
-![Enable](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Enable-SCM-API-01.png)
+
+
