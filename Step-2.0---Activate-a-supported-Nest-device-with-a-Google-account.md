@@ -1,6 +1,6 @@
 ## Step 2.0 - Activate a supported Nest device with a Google account
 
-If you have already migrated your Nest account to Google, you can skip to [Step 3.0](), otherwise, now is the time to do that...  
+If you have already migrated your Nest account to Google, you can skip to [Step 3.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SCM-API-and-Get-OAuth-Client-ID-for-the-Google-Cloud-Platform#step-30---create-a-google-cloud-platform-gcp-project-to-enable-the-sdm-api-and-get-an-oauth-20-client-id), otherwise, now is the time to do that...  
 
 In order to use the SDM API, you will need to enable access to each of your supported devices.  If you are currently using the [OpenHAB Nest Binding](https://www.openhab.org/addons/bindings/nest/) and **"Works With Nest"** to connect your devices to openHAB, you would need to leave the "Works With Nest" developer program and migrate your Nest account to a Google account (i.e. your devices to the Google account). _Once you migrate accounts, this cannot be un-done!_
 
@@ -39,7 +39,7 @@ The instructions are straightforward and require you to do this from your Nest a
 >
 >8. You’re all set. Select Done. 
 
-Now that you have your Nest devices associated with a google account, we can go on to [Step 3.0]() and get set up on the Google Cloud Platform that hosts the SDM API.  
+Now that you have your Nest devices associated with a google account, we can go on to [Step 3.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SCM-API-and-Get-OAuth-Client-ID-for-the-Google-Cloud-Platform#step-30---create-a-google-cloud-platform-gcp-project-to-enable-the-sdm-api-and-get-an-oauth-20-client-id) and get set up on the Google Cloud Platform that hosts the SDM API.  
 
 
 
