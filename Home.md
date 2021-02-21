@@ -13,7 +13,7 @@ Information on migrating your Nest account can be found here - [FAQs about accou
 **Supported Device List**
 | [Nest Thermostat](https://developers.google.com/nest/device-access/api/thermostat)| [Nest Cam](https://developers.google.com/nest/device-access/api/camera) | [Nest Hello Doorbell](https://developers.google.com/nest/device-access/api/doorbell) | [Nest Hub Max](https://developers.google.com/nest/device-access/api/display)|
 | --------------------- | ------------------- | -------------------- | --------------------|
-| ![Thermostat](/doc/device-thermostat_480.png) | ![Camera](/doc/device-camera_480.png) | ![Hello](/doc/device-hello_480.png) | ![Hub](/doc/device-hub-max_480.png) |
+| ![Thermostat](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/device-thermostat_480.png) | ![Camera](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/device-camera_480.png) | ![Hello Doorbell](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/device-hello_480.png) | ![Hub](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/device-hub-max_480.png) |
 | Read state and change thermostat modes and setpoints. | Access camera livestreams and camera events | Know when the doorbell is pressed and see the related camera snapshot. | Access camera features of the display, such as livestreams and camera events. |
 | [Thermostat guide](https://developers.google.com/nest/device-access/api/thermostat) | [Camera guide](https://developers.google.com/nest/device-access/api/camera) | [Doorbell guide](https://developers.google.com/nest/device-access/api/doorbell) | [Display guide](https://developers.google.com/nest/device-access/api/display) |
  
