@@ -1,4 +1,4 @@
-### Step 1.0 - Register for Device Access
+## Step 1.0 - Register for Device Access
 If you have not already done this, follow the link to the Device Access Console below.  You will be setting up a device access sandbox account, and Yes, there is a one-time fee of $5.00 USD to set up device access (not unreasonable).  
 
 > Before creating your first project, you must register for Device Access. Registration consists of the acceptance of the Google API and Device Access Sandbox Terms >of Service, along with a one-time, non-refundable fee (US$5) per account.
