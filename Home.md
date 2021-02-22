@@ -38,11 +38,11 @@ The majority of this content is consolidated from the Google sites that walk you
 
 The configuration for NestDeviceAccess binding holds a number of parameters/settings that are needed to in order to discover and communicate with your Nest devices.  These parameters are stored in a file called `nestdeviceaccess.cfg` and placed in the services folder in your openHAB system.  The table below lists those parameters and identifies which of the steps below explain how to set up/determine that information.
 
-**Nest Device Access Configuration File Settings**
+**Nest Device Access Configuration File Settings (nestdeviceaccess.cfg)**
 | Parameter | Description | Step    |
 | --------- | ----------- | ------- |
 |projectId  | is the Google project provided through the project creation process | [4.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) |
-|clientId | is the Google OAuth 2.0 clientId for your application | [3.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#step-30---enable-the-sdm-api--get-oauth-client-id) | 
+|[clientId](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#binding-configuration-parameter-clientid) | is the Google OAuth 2.0 clientId for your application | [3.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#step-30---enable-the-sdm-api--get-oauth-client-id) | 
 | clientSecret | is the Google clientSecret used to fetch the initial and refresh accessTokens | [x.0]() |
 | authorizationToken | is used to authorize your devices with the project and provide the user with a unique refresh and first time access token | [x.0]() |
 | refreshToken | is used to get accessTokens from the application | [x.0]() |
