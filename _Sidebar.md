@@ -6,5 +6,5 @@
 - [Step 3.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#step-30---enable-the-sdm-api--get-oauth-client-id) - Enable the SDM API & Get OAuth Client ID
 - [Step 4.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) - Create a Device Access Project
 - [Step 5.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-50---authorize-an-account) - Authorize an account
-  - [Step 5.1]() - Link your account
+  - [Step 5.1](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-51---link-your-account) - Link your account
 
