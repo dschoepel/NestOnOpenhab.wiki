@@ -40,8 +40,8 @@ The configuration for NestDeviceAccess binding holds a number of parameters/sett
 
 **Nest Device Access Configuration File Settings (nestdeviceaccess.cfg)**
 | Parameter | Description | Step    |
-| --------- | ----------- | ------- |
-|projectId  | is the Google project provided through the project creation process | [4.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) |
+| - | - | - |
+| [projectId](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#binding-configuration-parameter-projectid)  | is the Google project provided through the project creation process and can be found on the Device Access Console for the project | [4.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) |
 |[clientId](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#binding-configuration-parameter-clientid-clientsecret) | is the Google OAuth 2.0 clientId for your application | [3.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#step-30---enable-the-sdm-api--get-oauth-client-id) | 
 | [clientSecret](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#binding-configuration-parameter-clientid-clientsecret) | is the Google OAuth 2.0 Client Secret used to fetch the initial and refresh accessTokens | [3.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#step-30---enable-the-sdm-api--get-oauth-client-id) |
 | authorizationToken | is used to authorize your devices with the project and provide the user with a unique refresh and first time access token | [x.0]() |
