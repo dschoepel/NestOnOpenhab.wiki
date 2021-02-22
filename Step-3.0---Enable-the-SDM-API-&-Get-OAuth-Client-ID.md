@@ -15,8 +15,8 @@ If your going through this for the first time, you should go to the Device Acces
 | ![Enable](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Enable-SCM-API-04.png) | 5. Select or type the details exactly as they are shown in the screen shot. <br> <br> &nbsp; &nbsp; &#9726; When it asks "Where are you calling from?", select **Web Server**. <br>  &nbsp; &nbsp; &#9726; Enter _https://www.google.com_ as the value for **Authorized redirect URIs**. <br> <br> Click CREATE to accept these entries and display your new client ID information. <br> |
 | ![Enable](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Enable-SCM-API-05.png) | 6. **Do Not** close this screen until you have done these three (3) things... <br>  &nbsp; &nbsp; **i.** Download the json formatted file with your OAuth credentials <br>  &nbsp; &nbsp; **ii.** Save your Client Secret copying it to the clipboard by clicking on the &#x2398; symbol and pasting in the same text file <br> &nbsp; &nbsp; **iii.** Save your Client ID copying it to the clipboard by clicking on the &#x2398; symbol and pasting in a text file |
 
-#### Binding configuration parameter: clientId ####
-The OAuth Client ID is used in the binding configuration file (nestdeviceaccess.cfg)
+#### Binding configuration parameter: clientId, clientSecret ####
+The OAuth Client ID and Client Secret are used in the binding configuration file (nestdeviceaccess.cfg)
 
 
 
