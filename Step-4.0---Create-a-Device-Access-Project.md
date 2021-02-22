@@ -15,3 +15,5 @@ Return to the Device Access Console.
 #### Binding configuration parameter: projectId ####
 The Project ID is used in the binding configuration file (nestdeviceaccess.cfg)
 
+Make note of this ID, it is used in OAuth and SDM API calls. It is specific to your Device Access project.
+
