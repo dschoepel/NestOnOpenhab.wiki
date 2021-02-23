@@ -33,7 +33,7 @@ The instructions are very clear what on you need to do; your goal is to get to s
 | 1. Open link in web browser | Use the code block to build a URL with projectId and clientId and paste into web browser address bar. | ![URL Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/link-account-01.png)|
 | 2-3. Choose Account/Nest permissions | Blah Blah | ![Device Permissions](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/nest-device-permissions-01.png)|
 | 4. Choose account | blah blah | ![Choose Account]()|
-| 5. Allow project access to account | Blah Blah | ![Allow Access]() ![Allow Access]()|
+| 5. Allow project access to account | Blah Blah | ![Allow Access](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/choose-an-account-2.png) ![Allow Access](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/allow-access-confirm-1.png)|
  
 
 ---------------------------
