@@ -57,3 +57,7 @@ The configuration for NestDeviceAccess binding holds a number of parameters/sett
 | [GPC Credentials Page](https://console.developers.google.com/apis/credentials) | Google OAuth 2.0 credentials (clientId, clientSecret) |
 | [Link]() | Link text description |
 
+-------------------------
+| [NEXT &#10097; &#10097; &#10097;]() |
+| ---: |
+
