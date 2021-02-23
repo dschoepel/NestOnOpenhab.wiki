@@ -20,5 +20,10 @@ The OAuth Client ID and Client Secret are used in the binding configuration file
 
 These can be found on the [GPC Credentials Page](https://console.developers.google.com/apis/credentials). Click on the name of your OAuth 2.0 Client ID to open a detail screen that displays these values and also has a link to download the `.json` file that you need to store in the **services** folder in your **openHAB-conf** (configuration) folder.
 
+-------------------------
+
+| [&#10096; &#10096; &#10096; Step 2.0 -  Activate a Supported Nest Device ](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-2.0---Activate-a-supported-Nest-device-with-a-Google-account#step-20---activate-a-supported-nest-device-with-a-google-account) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [ Step 4.0 - Create a Device Access Project &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) | 
+| :--- | :---: | ---: | 
+
 
 
