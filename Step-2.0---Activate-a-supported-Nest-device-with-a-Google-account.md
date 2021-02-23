@@ -44,7 +44,7 @@ Once you have your Nest devices associated with a Google account, we can go on t
 
 -------------------------
 
-| [&#10096; &#10096; &#10096; PREVIOUS ](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [HOME]() | [ NEXT &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-2.0---Activate-a-supported-Nest-device-with-a-Google-account#step-20---activate-a-supported-nest-device-with-a-google-account) | 
+| [&#10096; &#10096; &#10096; PREVIOUS ]() | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [ NEXT &#10097; &#10097; &#10097;]() | 
 | :--- | :---: | ---: | 
 
 
