@@ -16,3 +16,6 @@ The screen shot below has my project info shaded out.
 The first time you access the Console, you should only see the "create a project" card.  
 
 Once you have created a project (Step 4.0), your Console will look similar to the image above. So far so good...
+-------------------------
+| [&#10096; &#10096; &#10096; PREVIOUS]() | [NEXT &#10097; &#10097; &#10097;]() | 
+| :--- | ---: | 
