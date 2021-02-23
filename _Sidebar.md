@@ -8,4 +8,5 @@
 - [Step 4.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) - Create a Device Access Project
 - [Step 5.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-50---authorize-an-account) - Authorize an account
   - [Step 5.1](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-51---link-your-account) - Link your account
+  - [Step 5.2](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-52---get-an-access-token) - Get an access token
 
