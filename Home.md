@@ -58,6 +58,6 @@ The configuration for NestDeviceAccess binding holds a number of parameters/sett
 | [Link]() | Link text description |
 
 -------------------------
-| [NEXT &#10097; &#10097; &#10097;]() |
+| [NEXT &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-1.0---Register-for-Device-Access#step-10---register-for-device-access) |
 | ---: |
 
