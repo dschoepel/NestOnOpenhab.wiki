@@ -26,17 +26,25 @@ Google has made it a bit easier to build this URL on the Quick Start Guide page 
 
 After pasting the URL into your web browsers address bar, hit Enter to begin the account linking process outlined on the "Link your account" section of the Quick Start Guide -> [Authorize an Account](https://developers.google.com/nest/device-access/authorize) page. 
 
-The instructions are very clear what you need to do, your goal is to get to step 6 and capture the Authorization Code that they send back in the URL of the address bar.
+The instructions are very clear what on you need to do; your goal is to get to step 6, _this is the least obvious part_, and capture the Authorization Code that they send back in the URL of the address bar.
+
+| Step | Description | Screen Shot |
+| - | - | - |
+| 1. Open link in web browser | Use the code block to build a URL with projectId and clientId and paste into web browser address bar. | ![URL Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/link-account-01.png)|
+| 2-3. Choose Account/Nest permissions | Blah Blah | ![Device Permissions](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/nest-device-permissions-01.png)|
+| 4. Choose account | blah blah | ![Choose Account](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/choose-an-account-1.png)|
+| 5. Allow project access to account | Blah Blah | ![Allow Access](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/choose-an-account-2.png)|
+ 
 
 ---------------------------
->**NOTE:** The following steps will require you to enter Curl commands from a command line interface on your system.  
+>**NOTE:** The following steps will require you to enter `curl` commands from a command line interface on your system.  
 > - These work best if you can use a Linux based operating system. Typically, if you don't have console access, you would SSH into your system to execute commands on the command line interface (CLI).
 > - If you need to use a Windows PC, you can try these from the command line, but for https you will need to enclose the URL in double quotes (") rather than single quotes (').  I have not had success with this, so try at your own risk.
 > - On Windows/MAC you could also install git which has a command line interface (bash) where you can run the commands.  Here is one link to instructions to [Install Git](https://github.com/git-guides/install-git).  I have had success with this approach.
 --------------------------------
 
 ### Step 5.2 - Get an access token ###
-In this step we will use the authorization code to retrieve an access token, that you can use to call the SDM API.
+In this step we will use the authorization code you copied from the URL in the account linking step to retrieve an access token that you will use to call the SDM API.
 
 
 
