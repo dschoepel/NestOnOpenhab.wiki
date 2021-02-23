@@ -19,5 +19,5 @@ Once you have created a project (Step 4.0), your Console will look similar to th
 
 -------------------------
 
-| [&#10096; &#10096; &#10096; PREVIOUS ](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [ NEXT &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-2.0---Activate-a-supported-Nest-device-with-a-Google-account#step-20---activate-a-supported-nest-device-with-a-google-account) | 
+| [&#10096; &#10096; &#10096; Home - Step-By Step Guide](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [ Step 2.0 - Activate a Supported Nest Device &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-2.0---Activate-a-supported-Nest-device-with-a-Google-account#step-20---activate-a-supported-nest-device-with-a-google-account) | 
 | :--- | ---: | 
