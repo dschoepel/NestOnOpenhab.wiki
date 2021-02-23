@@ -34,6 +34,7 @@ The instructions are very clear what on you need to do; your goal is to get to s
 | 2-3. Choose Account/Nest permissions | Blah Blah | ![Device Permissions](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/nest-device-permissions-01.png)|
 | 4. Choose account | blah blah | ![Choose Account](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/choose-an-account-1.png)|
 | 5. Allow project access to account | Blah Blah | ![Allow Access](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/choose-an-account-2.png) ![Allow Access](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/allow-access-confirm-1.png)|
+| 6. Copy authorization code | You should be redirected to https://www.google.com. The Authorization Code is returned as the code parameter in the URL, which should be in this format: <br> ![Authorization Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/authorization-code-1.png) <br> ttt | |
  
 
 ---------------------------
