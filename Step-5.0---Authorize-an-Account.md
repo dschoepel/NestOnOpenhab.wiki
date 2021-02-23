@@ -12,7 +12,7 @@ The code will be used in Step 5.2 to generate an access and refresh token needed
 
 For this step you will need your **projectId** and your OAuth **clientId** to build a URL that you will paste into your web browser.  
 
-Google has made it a bit easier to build this URL on the Quick Start Guide page for [Authorizing an Account](https://developers.google.com/nest/device-access/authorize) (use this link to go to the page where they have provided a code block, paste your **projectId** and **clientId** into the URL where you see the red prompts, then copy the URL so it can be pasted into your web browsers address bar).
+Google has made it a bit easier to build this URL on the Quick Start Guide page for [Authorizing an Account](https://developers.google.com/nest/device-access/authorize) (use this link to go to the page where they have provided a code block, paste your **projectId** and **clientId** into the URL where you see the red prompts, then copy the URL so it can be pasted into your web browser's address bar).
 
 **URL code block:**
 
