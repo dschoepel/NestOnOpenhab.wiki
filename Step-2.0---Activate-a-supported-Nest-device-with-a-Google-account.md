@@ -44,7 +44,7 @@ Once you have your Nest devices associated with a Google account, we can go on t
 
 -------------------------
 
-| [&#10096; &#10096; &#10096; PREVIOUS ]() | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [ NEXT &#10097; &#10097; &#10097;]() | 
+| [&#10096; &#10096; &#10096; PREVIOUS ](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-1.0---Register-for-Device-Access#step-10---register-for-device-access) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [ NEXT &#10097; &#10097; &#10097;]() | 
 | :--- | :---: | ---: | 
 
 
