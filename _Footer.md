@@ -1,10 +1,26 @@
-&#10096; &#9472; Previous <br>
-&#10132;  
-&#10140;
-&#8617; 
-&#8618;
-&#10097;
-&#10096; 
+<table>
+    <tr>
+        <td class="d1">
+            &#8617; PREVIOUS
+        </td>
+        <td class="d2">
+           &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; HOME &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+        </td>
+        <td class="d3">NEXT &#8618;</td>
+    </tr>
+</table>
 
-<h1 style="text-align:center;">Centered Heading</h1>
-<p style="text-align:center;">Centered paragraph.</p> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
