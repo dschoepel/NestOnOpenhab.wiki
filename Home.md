@@ -55,7 +55,7 @@ The configuration for NestDeviceAccess binding holds a number of parameters/sett
 | --- | --- |
 | [Device Access Console](https://console.nest.google.com/device-access/project-list) | Nest device access project info (projectId, clientId), device traits documentaion, enable/disable events (pub/sub subscription) |
 | [GPC Credentials Page](https://console.developers.google.com/apis/credentials) | Google OAuth 2.0 credentials (clientId, clientSecret) |
-| [Link]() | Link text description |
+| [PCM](https://nestservices.google.com/partnerconnections) | Partner Connections Manager - Allows you to manage which Nest devices are connected to a Device Access project.  This is the same page you initially used to grant access to your Nest devices in Step 5.1  |
 
 -------------------------
 | [NEXT &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-1.0---Register-for-Device-Access#step-10---register-for-device-access) |
