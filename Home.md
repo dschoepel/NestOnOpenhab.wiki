@@ -50,3 +50,10 @@ The configuration for NestDeviceAccess binding holds a number of parameters/sett
 | subscriptionId | for the PubSub that was enabled. This is a named value when creating the pubsub subscription | [x.0]() |
 | pubsubProjectId | is the project identifier that was provided to you when creating the pubsub. ex nest-XXXXXXXXXX | [x.0]() |
 
+## Useful Links ##
+| Link | Description |
+| --- | --- |
+| [Device Access Console](https://console.nest.google.com/device-access/project-list) | Nest device access project info (projectId, clientId), device traits documentaion, enable/disable events (pub/sub subscription) |
+| [GPC Credentials Page](https://console.developers.google.com/apis/credentials) | Google OAuth 2.0 credentials (clientId, clientSecret) |
+| [Link]() | Link text description |
+
