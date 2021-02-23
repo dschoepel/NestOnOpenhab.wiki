@@ -37,7 +37,7 @@ The instructions are very clear what on you need to do; your goal is to get to s
  
 
 ---------------------------
->**NOTE:** The following steps will require you to enter `curl` commands from a command line interface on your system.  
+>**NOTE:** In the following steps you will need to enter `curl` commands from a command line interface on your system.  
 > - These work best if you can use a Linux based operating system. Typically, if you don't have console access, you would SSH into your system to execute commands on the command line interface (CLI).
 > - If you need to use a Windows PC, you can try these from the command line, but for https you will need to enclose the URL in double quotes (") rather than single quotes (').  I have not had success with this, so try at your own risk.
 > - On Windows/MAC you could also install git which has a command line interface (bash) where you can run the commands.  Here is one link to instructions to [Install Git](https://github.com/git-guides/install-git).  I have had success with this approach.
