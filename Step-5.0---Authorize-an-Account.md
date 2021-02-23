@@ -24,7 +24,7 @@ Google has made it a bit easier to build this URL on the Quick Start Guide page 
     response_type=code&
     scope=https://www.googleapis.com/auth/sdm.service
 
-After pasting the URL into your web browsers address bar, hit Enter to begin the account linking process outlined on the "Link your account" section of the Quick Start Guide -> [Authorize an Account](https://developers.google.com/nest/device-access/authorize) page. 
+After pasting the URL into your web browser's address bar, hit Enter to begin the account linking process outlined on the "Link your account" section of the Quick Start Guide -> [Authorize an Account](https://developers.google.com/nest/device-access/authorize) page. 
 
 The instructions are very clear what on you need to do; your goal is to get to step 6, _this is the least obvious part_, and capture the Authorization Code that they send back in the URL of the address bar.
 
