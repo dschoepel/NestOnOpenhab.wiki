@@ -18,5 +18,7 @@ If your going through this for the first time, you should go to the Device Acces
 #### Binding configuration parameter: clientId, clientSecret ####
 The OAuth Client ID and Client Secret are used in the binding configuration file (nestdeviceaccess.cfg)
 
+These can be found on the [GPC Credentials Page](https://console.developers.google.com/apis/credentials). Click on the name of your OAuth 2.0 Client ID to open a detail screen that displays these values and also has a link to download the `.json` file that you need to store in the **services** folder in your **openHAB-conf** (configuration) folder.
+
 
 
