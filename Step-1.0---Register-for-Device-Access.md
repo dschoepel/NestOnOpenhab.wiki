@@ -17,5 +17,5 @@ The first time you access the Console, you should only see the "create a project
 
 Once you have created a project (Step 4.0), your Console will look similar to the image above. So far so good...
 -------------------------
-| [&#10096; &#10096; &#10096; PREVIOUS]() | [NEXT &#10097; &#10097; &#10097;]() | 
+| [&#10096; &#10096; &#10096; PREVIOUS](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [NEXT &#10097; &#10097; &#10097;]() | 
 | :--- | ---: | 
