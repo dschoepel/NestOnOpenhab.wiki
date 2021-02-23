@@ -1,6 +1,7 @@
 - [Home Page](https://github.com/dschoepel/NestOnOpenhab/wiki) 
   - [Considerations](https://github.com/dschoepel/NestOnOpenhab/wiki#considerations-the-google-sdm-api-with-nest-device-access-binding)
   - [Step By Step](https://github.com/dschoepel/NestOnOpenhab/wiki#step-by-step)
+  - [Useful Links](https://github.com/dschoepel/NestOnOpenhab/wiki/Home/_edit#useful-links)
 - [Step 1.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-1.0---Register-for-Device-Access#step-10---register-for-device-access) - Register for Device Access Program
 - [Step 2.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-2.0---Activate-a-supported-Nest-device-with-a-Google-account#step-20---activate-a-supported-nest-device-with-a-google-account) - Activate a Supported Nest Device
 - [Step 3.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#step-30---enable-the-sdm-api--get-oauth-client-id) - Enable the SDM API & Get OAuth Client ID
