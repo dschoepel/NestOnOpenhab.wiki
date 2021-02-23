@@ -16,6 +16,8 @@ The screen shot below has my project info shaded out.
 The first time you access the Console, you should only see the "create a project" card.  
 
 Once you have created a project (Step 4.0), your Console will look similar to the image above. So far so good...
+
 -------------------------
-| [&#10096; &#10096; &#10096; PREVIOUS](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [NEXT &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-2.0---Activate-a-supported-Nest-device-with-a-Google-account#step-20---activate-a-supported-nest-device-with-a-google-account) | 
+
+| [&#10096; &#10096; &#10096; PREVIOUS &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; NEXT &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-2.0---Activate-a-supported-Nest-device-with-a-Google-account#step-20---activate-a-supported-nest-device-with-a-google-account) | 
 | :--- | ---: | 
