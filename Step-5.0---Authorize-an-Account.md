@@ -60,7 +60,7 @@ The binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-
 
 -------------------------
 
-| [&#10096; &#10096; &#10096; Step 4.0 - Create a Device Access Project ](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-2.0---Activate-a-supported-Nest-device-with-a-Google-account#step-20---activate-a-supported-nest-device-with-a-google-account) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [Step 6.0 -  &#10097; &#10097; &#10097;]() | 
+| [&#10096; &#10096; &#10096; Step 4.0 - Device Access Project ](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [Step 6.0 -  &#10097; &#10097; &#10097;]() | 
 | :--- | :---: | ---: | 
 
 
