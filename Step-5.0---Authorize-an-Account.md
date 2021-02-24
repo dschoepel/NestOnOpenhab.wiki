@@ -48,9 +48,19 @@ In this step we will use the authorization code you copied from the URL in the a
 Similar to the previous step, Google has made it a bit easier to build the `curl` commands on the Quick Start Guide page for [Authorizing an Account](https://developers.google.com/nest/device-access/authorize) (use this link to go to the page where they have provided a code blocks for each `curl` command in the **"Get an access token"** section.  Paste your values in the command where you see the red prompts, then copy the command so it can be pasted into your terminal screen and executed.
 
 
-| Step | Description | Screen Shot |
-| - | - | - |
-| 1. Request access and refresh tokens. | Open a terminal and run the following curl command, replacing oauth2-client-id and oauth2-client-secret with the clientId and clientSecret from your [GCP Credentials](https://console.developers.google.com/apis/credentials), and authorization-code with the code you received in the previous step. <br> <br> The clientId and clientSecret can be found on the [GPC Credentials Page](https://console.developers.google.com/apis/credentials). Click on the name of your OAuth 2.0 Client ID to open a detail screen that displays these values and also has a link to download the `.json` file that you need to store in the **services** folder in your **openHAB-conf** (configuration) folder. | ![Token Request](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/curl-token-request-2.png) | 
+| Step | Description |
+| - | - |
+| 1. Request access and refresh tokens. | Open a terminal and run the following curl command, replacing oauth2-client-id and oauth2-client-secret with the **clientId** and **clientSecret** from your [GCP Credentials](https://console.developers.google.com/apis/credentials), and **authorization-code** with the code you received in the previous step. <br> <br> This command's URL has some embedded carriage returns that will prevent it from working when you paste it into your terminal command line. To fix this: <br> <br> &#9726; Paste the curl command into a notepad or text editor. <br> &#9726; At the end of each line, hit the delete key to remove the carriage return. <br> &#9726; When your done, the command URL should be one continuous string of characters. <br> &#9726; Then paste the updated `curl` command into your terminal and press Enter. <br>  <br> ![Token Request](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/curl-token-request-2.png) <br> The **clientId** and **clientSecret** can be found on the [GPC Credentials Page](https://console.developers.google.com/apis/credentials). Click on the name of your OAuth 2.0 Client ID to open a detail screen that displays these values and also has a link to download the `.json` file that you need to store in the **services** folder in your **openHAB-conf** (configuration) folder. |
+| 2. Copy access and refresh tokens | Google OAuth returns two tokens, an access token and a refresh token: <br> <br>  |
+
+```
+ "access_token": "ya29.a0AfH6SMBCvNWAbrAKLPFKKA582UIzYRsa19VDAM_yhxqikRCVfIBATrvuB2PVtjrZljcDv9EiYijKabbeZZMLmBo_BIazYEfrwfJjlbTUfVhRvQjvszQ3rAgMN-E84hHYgA1fKxO0ClU3izk_IOZhEJwqjjMdVnDEYntBDI1BGBk",
+  "expires_in": 3599,
+  "refresh_token": "1//0foVjdyKcLnjQCgYIARAAGA8SNwF-L9Ir_754BZUcAWmBwjE0Q1SM6FjsmpC9CC4xFf92ZWoJsYJ1SlxJmIjD1cs5zaMTTZ7sj_U",
+  "scope": "https://www.googleapis.com/auth/sdm.service",
+  "token_type": "Bearer"
+
+```
 -------------------------
 
 | [&#10096; &#10096; &#10096; Step 4.0 - Create a Device Access Project ](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-2.0---Activate-a-supported-Nest-device-with-a-Google-account#step-20---activate-a-supported-nest-device-with-a-google-account) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [Step 6.0 -  &#10097; &#10097; &#10097;]() | 
