@@ -30,11 +30,11 @@ The instructions are very clear what on you need to do; your goal is to get to s
 
 | Step | Description | Screen Shot |
 | - | - | - |
-| 1. Open link in web browser | Use the code block to build a URL with projectId and clientId and paste into web browser address bar. | ![URL Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/link-account-01.png)|
-| 2-3. Choose Account/Nest permissions | Blah Blah | ![Device Permissions](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/nest-device-permissions-01.png)|
+| 1. Open link in web browser | Use the code block to build a URL with your **projectId** (from Step 4.0) and **clientId** (from Step 3.0); copy and paste the URL into web browser address bar and press Enter. | ![URL Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/link-account-01.png)|
+| 2-3. Choose Account/Nest permissions | If you have entered a valid projectId and clientId, the Partner Connections Manager will be called and will display the Google Nest Permissions screen for the Nest devices associated with your acccount. <br> <br>  &nbsp; &nbsp; &#9726; All devices that are supported by the SDM API will be listed <br> &nbsp; &nbsp; &#9726; Use the toggle button to connect them to the project you created in Step 4.0. | ![Device Permissions](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/nest-device-permissions-01.png)|
 | 4. Choose account | blah blah | ![Choose Account](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/choose-an-account-1.png)|
 | 5. Allow project access to account | Blah Blah | ![Allow Access](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/choose-an-account-2.png) ![Allow Access](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/allow-access-confirm-1.png)|
-| 6. Copy authorization code | You should be redirected to https://www.google.com. The Authorization Code is returned as the code parameter in the URL, which should be in this format: <br> ![Authorization Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/authorization-code-1.png) <br> ttt | |
+| 6. Copy authorization code | You should be redirected to https://www.google.com. The Authorization Code is returned as the code parameter in the URL, which should be in this format: <br> ![Authorization Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/authorization-code-1.png) <br> ttt | ![Authorization Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/authorization-code-2.png) |
  
 
 ---------------------------
