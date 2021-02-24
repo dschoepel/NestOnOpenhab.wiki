@@ -16,7 +16,7 @@ If your going through this for the first time, you should go to the Device Acces
 | ![Enable](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/Enable-SCM-API-05.png) | 6. **Do Not** close this screen until you have done these three (3) things... <br>  &nbsp; &nbsp; **i.** Download the json formatted file with your OAuth credentials <br>  &nbsp; &nbsp; **ii.** Save your Client Secret copying it to the clipboard by clicking on the &#x2398; symbol and pasting in the same text file <br> &nbsp; &nbsp; **iii.** Save your Client ID copying it to the clipboard by clicking on the &#x2398; symbol and pasting in a text file |
 
 #### Binding configuration parameter: clientId, clientSecret ####
-The OAuth Client ID and Client Secret are used in the binding configuration file (nestdeviceaccess.cfg)
+The OAuth Client ID and Client Secret are used in the binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg))
 
 These can be found on the [GPC Credentials Page](https://console.developers.google.com/apis/credentials). Click on the name of your OAuth 2.0 Client ID to open a detail screen that displays these values and also has a link to download the `.json` file that you need to store in the **services** folder in your **openHAB-conf** (configuration) folder.
 
