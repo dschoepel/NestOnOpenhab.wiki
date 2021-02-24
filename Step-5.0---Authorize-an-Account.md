@@ -54,7 +54,7 @@ Similar to the previous step, Google has made it a bit easier to build the `curl
 | 2. Copy access and refresh tokens | Google OAuth returns two tokens, an access token and a refresh token: <br> ![OAuth Response](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/tokens-response-example-1.png) <br> **IMPORTANT:** Copy both these values (minus the double quotes) to a notepad or text file. <br> The access token is used to call the SDM API and the refresh token is used to get a new access token. |
 
 #### Binding configuration parameter: authorizationToken, refreshToken ####
-The binding configuration file ( [nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg) ) refers to the:
+The binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg)) refers to the:
 - access-token as the authorizationToken 
 - refresh-token as refreshToken  
 
