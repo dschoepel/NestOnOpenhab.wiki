@@ -19,7 +19,7 @@ Make note of this ID, it is used in OAuth and SDM API calls. It is specific to y
 
 -------------------------
 
-| [&#10096; &#10096; &#10096; Step 3.0 -  Enable SDM API ]https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#step-30---enable-the-sdm-api--get-oauth-client-id) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [ Step 5.0 - Authorize Account &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-50---authorize-an-account) | 
+| [&#10096; &#10096; &#10096; Step 3.0 -  Enable SDM API ](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#step-30---enable-the-sdm-api--get-oauth-client-id) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [ Step 5.0 - Authorize Account &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-50---authorize-an-account) | 
 | :--- | :---: | ---: | 
 
 
