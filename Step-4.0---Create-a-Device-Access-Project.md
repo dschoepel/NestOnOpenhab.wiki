@@ -13,7 +13,7 @@ Return to the Device Access Console.
 | ![Device Access Console Project Detail](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/device-access-console-project-2.png) | **4. Device Access Console Project Details.** <br>  <br> &#9726;  Your new project details should look something like this screen shot. <br> &#9726; Take note of your **Project Id**, this is needed for the binding configuration file.  <br> &#9726; You can also find your OAuth **Client ID** listed here, this is needed for the binding configuration file. <br> &#9726; **Note:** This is defined as a _sandbox_ project which is fine for personal use.  Sandbox projects are limited to 25 users across 5 structures.  Structures are multiple locations in the Nest app - (.e.g. Home, Vacation Home, etc. depending on how you group your devices) |
 
 #### Binding configuration parameter: projectId ####
-The Project ID is used in the binding configuration file ([nestdeviceaccess.cfg[(https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg))
+The Project ID is used in the binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg))
 
 Make note of this ID, it is used in OAuth and SDM API calls. It is specific to your Device Access project which can be found on the [Device Access Console](https://console.nest.google.com/device-access/project-list) for the project.
 
