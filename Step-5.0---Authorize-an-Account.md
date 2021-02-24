@@ -53,6 +53,15 @@ Similar to the previous step, Google has made it a bit easier to build the `curl
 | 1. Request access and refresh tokens. | Open a terminal and run the following curl command, replacing oauth2-client-id and oauth2-client-secret with the **clientId** and **clientSecret** from your [GCP Credentials](https://console.developers.google.com/apis/credentials), and **authorization-code** with the code you received in the previous step. <br> <br> This command's URL has some embedded carriage returns that will prevent it from working when you paste it into your terminal command line. To fix this: <br> <br> &#9726; Paste the curl command into a notepad or text editor. <br> &#9726; At the end of each line, hit the delete key to remove the carriage return. <br> &#9726; When your done, the command URL should be one continuous string of characters. <br> &#9726; Then paste the updated `curl` command into your terminal and press Enter. <br>  <br> ![Token Request](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/curl-token-request-2.png) <br> The **clientId** and **clientSecret** can be found on the [GPC Credentials Page](https://console.developers.google.com/apis/credentials). Click on the name of your OAuth 2.0 Client ID to open a detail screen that displays these values and also has a link to download the `.json` file that you need to store in the **services** folder in your **openHAB-conf** (configuration) folder. |
 | 2. Copy access and refresh tokens | Google OAuth returns two tokens, an access token and a refresh token: <br> ![OAuth Response](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/tokens-response-example-1.png) <br> **IMPORTANT:** Copy both these values (minus the double quotes) to a notepad or text file. <br> The access token is used to call the SDM API and the refresh token is used to get a new access token. |
 
+
+### Step 5.3 - Complete Authorization - Make a device list call ###
+Authorization is not complete until you make your first [devices.list](https://developers.google.com/nest/device-access/reference/rest/v1/enterprises.devices/list) call with your new access token. This initial call finishes the authorization process and enables events if you've already set up a Pub/Sub subscription.
+
+&#9888; **This call is required as part of authorization.** Until this call is made:
+- The authorized project will not appear on the Partner Connections Manager.
+- Events will not be published.
+
+
 #### Binding configuration parameter: authorizationToken, refreshToken ####
 The binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg)) refers to the:
 - access-token as the authorizationToken 
