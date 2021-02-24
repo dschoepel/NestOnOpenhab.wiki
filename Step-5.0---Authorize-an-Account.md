@@ -2,7 +2,7 @@
 
 With your Google Cloud Platform (GCP) and Device Access projects created, the next steps walk you through Google account authorization of your supported Google Nest devices for the Smart Device Management (SDM) API.
 
-### Step 5.1 - Link your account ###
+### Step 5.1 - Link your account ### 
 
 To view structures and devices, you must link a Google account to your Device Access project using the Partner Connections Manager (PCM). PCM allows the user to grant permission to allow developers to access their structures and device data.
 
@@ -31,22 +31,21 @@ The instructions are very clear what on you need to do; your goal is to get to s
 | Step | Description | Screen Shot |
 | - | - | - |
 | 1. Open link in web browser | Use the code block to build a URL with your **projectId** (from Step 4.0) and **clientId** (from Step 3.0); copy and paste the URL into web browser address bar and press Enter. | ![URL Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/link-account-01.png)|
-| 2-3. Choose Account/Nest permissions | If you have entered a valid projectId and clientId, the Partner Connections Manager will be called and will display the Google Nest Permissions screen for the Nest devices associated with your acccount. <br> <br>  &nbsp; &nbsp; &#9726; All devices that are supported by the SDM API will be listed <br> &nbsp; &nbsp; &#9726; Use the toggle button to connect them to the project you created in Step 4.0. | ![Device Permissions](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/nest-device-permissions-01.png)|
-| 4. Choose account | blah blah | ![Choose Account](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/choose-an-account-1.png)|
-| 5. Allow project access to account | Blah Blah | ![Allow Access](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/choose-an-account-2.png) ![Allow Access](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/allow-access-confirm-1.png)|
-| 6. Copy authorization code | You should be redirected to https://www.google.com. The Authorization Code is returned as the code parameter in the URL, which should be in this format: <br> ![Authorization Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/authorization-code-1.png) <br> ttt | ![Authorization Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/authorization-code-2.png) |
+| 2-3. Choose Account/Nest permissions | If you have entered a valid projectId and clientId, the Partner Connections Manager will be called and will display the Google Nest Permissions screen for the Nest devices associated with your acccount. <br> <br> &#9726; All devices that are supported by the SDM API will be listed <br> &#9726; Use the toggle button to link them to the project you created in Step 4.0. <br> &#9726; Initially I recommend you set all the toggle buttons to "ON".  <br> &#9726; You will be able to return to the Partner Connection Manager later if you decide to change these settings. <br> &#9726; When your ready, click on the NEXT button | ![Device Permissions](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/nest-device-permissions-01.png)|
+| 4. Choose account | On the **Choose an account to continue to _Project Name_** screen, where Project Name is the name of your Google Cloud Platform project. <br> <br> &#9726; Select the Google account you wish to authorize for the SDM API. <br> &#9726; Use the same Google account as before. | ![Choose Account](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/choose-an-account-1.png)|
+| 5. Allow project access to account | After clicking/selecting the Google account, you may see a warning screen prior to reaching the Confirm Your Choices screen.  If this happens: <br> <br> &#9726; Click on the `advanced` link. <br> &#9726; A second warning will be displayed.  <br> &#9726; Click on the `Go to "your GCP Project Name"` link to continue to the Confirm your address screen.  <br> <br> On the Project Name wants to access your Google Account screen, click the Allow button to give the project permission to access your Google account. <br> <br> **Note:** The screen shot won't look exactly like yours since this is the second time I went through these steps. | ![Allow Access](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/choose-an-account-2.png) ![Allow Access](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/allow-access-confirm-1.png)|
+| 6. Copy authorization code | You should be redirected to https://www.google.com. The Authorization Code is returned as the code parameter in the URL, which should be in this format: <br> ![Authorization Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/authorization-code-1.png) <br> Be sure to copy the URL and paste it somewhere like a text file or notepad so you can cut the Authorization code from it and use it for the next Step 5.2. <br> <br> &#9726; The Authorization code is found between the "...code=" and the "&scope..." part of the URL. <br>  &#9726;  This is a one time use code, you can repeat these steps again if you need to generate a new code and request new tokens. | ![Authorization Code](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/authorization-code-2.png) |
  
-
----------------------------
->**NOTE:** In the following steps you will need to enter `curl` commands from a command line interface on your system.  
+>**NOTE:** In the following steps, you will need to enter `curl` commands from a command line interface on your system.  
 > - These work best if you can use a Linux based operating system. Typically, if you don't have console access, you would SSH into your system to execute commands on the command line interface (CLI).
 > - If you need to use a Windows PC, you can try these from the command line, but for https you will need to enclose the URL in double quotes (") rather than single quotes (').  I have not had success with this, so try at your own risk.
 > - On Windows/MAC you could also install git which has a command line interface (bash) where you can run the commands.  Here is one link to instructions to [Install Git](https://github.com/git-guides/install-git).  I have had success with this approach.
---------------------------------
+
 
 ### Step 5.2 - Get an access token ###
 In this step we will use the authorization code you copied from the URL in the account linking step to retrieve an access token that you will use to call the SDM API.
 
+aasdf
 
 
 -------------------------
