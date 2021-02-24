@@ -54,13 +54,19 @@ Similar to the previous step, Google has made it a bit easier to build the `curl
 | 2. Copy access and refresh tokens | Google OAuth returns two tokens, an access token and a refresh token: <br> ![OAuth Response](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/tokens-response-example-1.png) <br> **IMPORTANT:** Copy both these values (minus the double quotes) to a notepad or text file. <br> The access token is used to call the SDM API and the refresh token is used to get a new access token. |
 
 
-### Step 5.3 - Complete Authorization - Make a device list call ###
-Authorization is not complete until you make your first [devices.list](https://developers.google.com/nest/device-access/reference/rest/v1/enterprises.devices/list) call with your new access token. This initial call finishes the authorization process and enables events if you've already set up a Pub/Sub subscription.
+### Step 5.3 - Complete Authorization -> Make a device list call ###
+Authorization is not complete until you make your first [devices.list](https://developers.google.com/nest/device-access/reference/rest/v1/enterprises.devices/list) call with your new access token. This initial call finishes the authorization process and enables events if you've already set up a Pub/Sub subscription (i.e. enabled events for your device access project).
 
 &#9888; **This call is required as part of authorization.** Until this call is made:
 - The authorized project will not appear on the Partner Connections Manager.
 - Events will not be published.
 
+Similar to the previous step, Google has made it a bit easier to build the `curl` commands on the Quick Start Guide page for [Authorizing an Account](https://developers.google.com/nest/device-access/authorize) (use this link to go to the page where they have provided a code blocks for each `curl` command in the **"Make a device list call"** section.  Paste your values in the command where you see the red prompts, then copy the command so it can be pasted into your terminal screen and executed.
+
+
+| Step | Description |
+| - | - |
+| 1. Device list call | Use `curl` to make this call for the `devices` endpoint to complete the authorization process.  Paste your projectId value in the "project-id" prompt and the access token you saved from Step 5.2 into the access-token prompt.  Copy the resulting command, paste into your terminal and press Enter: <br> ![Device List Call](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/device-list-call-1.png) <br> Your command should look something like this when you have entered your projectId and authorizationToken (access token): <br> ![Device List Call Example](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/device-list-call-2.png) |
 
 #### Binding configuration parameter: authorizationToken, refreshToken ####
 The binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg)) refers to the:
@@ -69,7 +75,7 @@ The binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-
 
 -------------------------
 
-| [&#10096; &#10096; &#10096; Step 4.0 - Device Access Project ](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [Step 6.0 -  &#10097; &#10097; &#10097;]() | 
+| [&#10096; &#10096; &#10096; Step 4.0 - Device Access Project ](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [Step 6.0 - Verify API Usability  &#10097; &#10097; &#10097;]() | 
 | :--- | :---: | ---: | 
 
 
