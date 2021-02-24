@@ -81,7 +81,7 @@ The binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-
 
 -------------------------
 
-| [&#10096; &#10096; &#10096; Step 4.0 - Device Access Project ](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [Step 6.0 - Subscribe To Events  &#10097; &#10097; &#10097;]() | 
+| [&#10096; &#10096; &#10096; Step 4.0 - Device Access Project ](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [Step 6.0 - Subscribe To Events  &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-6.0---Subscribe-To-Events#step-60---subscribe-to-events) | 
 | :--- | :---: | ---: | 
 
 
