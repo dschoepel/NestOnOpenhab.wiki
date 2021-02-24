@@ -17,5 +17,11 @@ The Project ID is used in the binding configuration file ([nestdeviceaccess.cfg]
 
 Make note of this ID, it is used in OAuth and SDM API calls. It is specific to your Device Access project which can be found on the [Device Access Console](https://console.nest.google.com/device-access/project-list) for the project.
 
+-------------------------
+
+| [&#10096; &#10096; &#10096; Step 4.0 -  Device Access Project ](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) | [HOME](https://github.com/dschoepel/NestOnOpenhab/wiki#nest-on-openhab---step-by-step-guide) | [ Step 4.0 - Device Access Project &#10097; &#10097; &#10097;]() | 
+| :--- | :---: | ---: | 
+
+
 
 
