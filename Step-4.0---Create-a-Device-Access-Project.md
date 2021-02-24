@@ -1,6 +1,6 @@
 ## Step 4.0 - Create a Device Access Project
 
-Return to the [Device Access Console](https://console.nest.google.com/device-access/project-list).
+Return to the [Device Access Console](https://console.nest.google.com/device-access/project-list) (hint: open this link in a new browser window).
 
 1. At the Console home screen, select **&oplus; Create project**.
 2. Fill out each screen in the creation process:
