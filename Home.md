@@ -58,6 +58,6 @@ The configuration for NestDeviceAccess binding holds a number of parameters/sett
 | [PCM](https://nestservices.google.com/partnerconnections) | Partner Connections Manager - Allows you to manage which Nest devices are connected to a Device Access project.  This is the same page you initially used to grant access to your Nest devices in Step 5.1  |
 
 -------------------------
-| [NEXT &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-1.0---Register-for-Device-Access#step-10---register-for-device-access) |
+| [Step 1.0 - Register for Device Access &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-1.0---Register-for-Device-Access#step-10---register-for-device-access) |
 | ---: |
 
