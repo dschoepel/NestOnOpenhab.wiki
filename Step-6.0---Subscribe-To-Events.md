@@ -3,6 +3,9 @@
 
 
 
+#### Binding configuration parameter: subscriptionId, pubsubProjectId ####
+The binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg)) refers to the:
+
 
 -------------------------
 
