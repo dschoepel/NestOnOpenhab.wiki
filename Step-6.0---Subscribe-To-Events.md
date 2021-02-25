@@ -1,5 +1,5 @@
 ## Step 6.0 - Subscribe To Events  ##
-&#9888; **This step assumes you have enabled Events for your Device Access Project**  If you have not enabled Events or are not sure:
+&#9888; **This step assumes you have enabled Events for your Device Access Project.** &nbsp; If you have not enabled Events or are not sure:
 - See Step The authorized project will not appear on the Partner Connections Manager.
 - Events will not be published.
 
