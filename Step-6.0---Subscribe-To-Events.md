@@ -17,14 +17,13 @@ There are a couple ways to set up a subscription; we will take a somewhat modifi
 
 The command to be executed is described on the Device Access-> Quick Start Guide -> [4. Subscribe to Events](https://developers.google.com/nest/device-access/subscribe-to-events) section called "Create a pull request".  
 
+| Step | Instructions |
+| :--- | :-- |
+| 1. Build the create subscription command. | &#9726;  Open the link to the Device Access-> Quick Start Guide -> [4. Subscribe to Events](https://developers.google.com/nest/device-access/subscribe-to-events) section called "Create a pull request" in a separate window. <br>  &#9726;   Look for the `gcloud pubsub subscriptions create` command. <br>  &#9726; Enter a name for the subscription (this can be anything that makes sense to you) in the `subscription-id` prompt. <br>  &#9726; Copy the project id for your project from the [Device Access Console](https://console.nest.google.com/device-access/project/) and paste it into the `project-id` prompt. ![Create subscription command](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-1.png) |
+| 2. Copy the create command. | &#9726; The command should look something like the screen shot below after you have pasted your values into the command. <br> &#9726; You will need to copy this command and paste it into the cloud shell termimal in the next step. <br> ![Create subscription command example](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-2.png) |
+|3. Open the Google Cloud Platform Dashboard and open the Google Cloud Shell. | &#9726; Use this link to open the [Google Cloud Platform Dashboard]() in a separate tab/window in our browser. <br> &#9726; Verify that your cloud platform project name is selected and click on the _terminal_ button in the upper right side of the screen. <br> &#9726; The screen shot below should look similar to what you see except for the command shown... <br> ![Open GPC Dashboard](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-0.png) |
+|4. Execute the `gcloud pubsub subscriptions create` command. | &#9726; Paste the `gcloud pubsub subscriptions create` command you built in step 1. <br> &#9726; Press enter to execute the command and create the subscription. <br> ![GPC Shell - Execute Command](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-3.png) |
 
-![Open GPC Dashboard](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-0.png)
-
-![Create subscription command](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-1.png)
-
-![Create subscription command example](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-2.png)
-
-![GPC Shell - Execute Command](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-3.png)
 
 
 
