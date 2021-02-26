@@ -22,7 +22,9 @@ The command to be executed is described on the Device Access-> Quick Start Guide
 
 ![Create subscription command](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-1.png)
 
-![Create subscription command example](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-3.png)
+![Create subscription command example](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-2.png)
+
+![GPC Shell - Execute Command](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-3.png)
 
 
 
