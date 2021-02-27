@@ -33,6 +33,71 @@ The subscriptionId and pubsubProjectId are used in the binding configuration fil
 
 ### Step 6.2 - Update [nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg) file ###
 
+You now have all the information you need to edit the NestDeviceAccess configuration file.  For your reference, the table below lists each of the configuration parameters:
+
+**Nest Device Access Configuration File Settings (nestdeviceaccess.cfg)**
+| Parameter | Description | Step    |
+| - | - | - |
+| [projectId](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#binding-configuration-parameter-projectid)  | is the Google project provided through the project creation process and can be found on the [Device Access Console](https://console.nest.google.com/device-access/project-list) for the project | [4.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-4.0---Create-a-Device-Access-Project#step-40---create-a-device-access-project) |
+|[clientId](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#binding-configuration-parameter-clientid-clientsecret) | is the Google OAuth 2.0 clientId for your application found here on the [GPC Credentials Page](https://console.developers.google.com/apis/credentials) | [3.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#step-30---enable-the-sdm-api--get-oauth-client-id) | 
+| [clientSecret](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#binding-configuration-parameter-clientid-clientsecret) | is the Google OAuth 2.0 Client Secret used to fetch the initial and refresh accessTokens found here on the [GPC Credentials Page](https://console.developers.google.com/apis/credentials)| [3.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#step-30---enable-the-sdm-api--get-oauth-client-id) |
+| [authorizationToken](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#binding-configuration-parameter-authorizationtoken-refreshtoken) | is used to authorize your devices with the project and provide the user with a unique refresh and first time access token | [5.2](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-52---get-an-access-token) |
+| [refreshToken](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#binding-configuration-parameter-authorizationtoken-refreshtoken) | is used to get accessTokens from the application | [5.2](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-52---get-an-access-token) |
+| [serviceAccountPath](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#binding-configuration-parameter-clientid-clientsecret-serviceaccountpath) | is the information that is used to get pubsub information. The contents of the file are made and downloaded from the Google IAM Console | [3.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-3.0---Enable-the-SDM-API-&-Get-OAuth-Client-ID#step-30---enable-the-sdm-api--get-oauth-client-id) |
+| [subscriptionId](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-6.0---Subscribe-To-Events#binding-configuration-parameter-subscriptionid-pubsubprojectid) | for the PubSub that was enabled. This is a named value when creating the pubsub subscription | [6.1](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-6.0---Subscribe-To-Events#step-61---create-a-pull-subscription) |
+| [pubsubProjectId](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-6.0---Subscribe-To-Events#binding-configuration-parameter-subscriptionid-pubsubprojectid) | is the project identifier that was provided to you when creating the pubsub. ex nest-XXXXXXXXXX | [6.1](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-6.0---Subscribe-To-Events#step-61---create-a-pull-subscription) |
+
+#### &#10102; Create a copy of the configuration file. ####
+ &#9726; Open a text editor you are familiar with (I used Visual Studio Code for this example).
+<br> &#9726; Open the link for the [nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg) file in a new browser tab/window, highlight all of the lines and copy the code.
+<br> &#9726; The code block should look something like this: <br>
+```cfg
+# Configuration for the Nest Device Access Binding
+#
+# There is general project information for Google that must be provided in order to discover Nest products
+# The configuration data is a per project configuration and can be changed by the user.
+# A sandbox project created by Brian Higginbotham @BHigg was created and listed below for testing purposes only
+# Use the project at your own risk for testing or create your own project through Google and enable the SDM APIs for individual use
+# Note this project is limited in nature,a sandbox project, to 30 API calls/min by Google.
+#
+#
+#projectId is the Google project provided through the project creation process
+projectId=
+
+#clientId is the Google clientId for your application
+clientId=
+
+#clientSecreat is the Google clientSecret used to fetch the initial and refresh accessTokens
+clientSecret=
+
+#authorizationToken is used to authorize your devices with the project and provide the user with a unique refresh and first time access token.
+authorizationToken=
+
+#refreshToken is used to get accessTokens from the application
+refreshToken=
+
+#ServiceAccount information that is used to get pubsub information. The contents of the file are made and downloaded from the Google IAM Console
+#example: /home/homeam/Documents/Openhab-Nest-Integrations-708223a60202.json
+serviceAccountPath=
+
+#SubscriptionId for the PubSub that was enabled.. This is a named value when creating the pubsub subscription
+subscriptionId=
+
+#pubsubProjectId is a project identifier that was provided to you when creating the pubsub.. ex openhab-nest-int-XXXXXXXXXX
+pubsubProjectId=
+
+```
+
+#### &#10103; Name and save the file. ####
+&#9726; Paste the code into your editor.
+<br> &#9726; Save the file as `nestdeviceaccess.cfg`; you can decide where, eventually you will need to place this in the **services** folder (`/etc/openhab2/services/`) of your openHAB 2 system.
+
+#### &#10104; Update the file with your parameters and save the file. ####
+&#9726; Paste each of your parameters into the file based on the appropriate name; see screen shot below:
+<br> ![Paste Configuration Code Into Editor]()
+<br> 
+
+
 
 -------------------------
 
