@@ -31,7 +31,7 @@ The command to be executed is described on the Device Access-> Quick Start Guide
 #### Binding configuration parameter: subscriptionId, pubsubProjectId ####
 The subscriptionId and pubsubProjectId are used in the binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg)).
 
-### Step 6.2 - Update [nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg) File ###
+### Step 6.2 - Update [nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg) file ###
 
 
 -------------------------
