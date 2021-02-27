@@ -57,6 +57,7 @@ The configuration for NestDeviceAccess binding holds a number of parameters/sett
 | [GPC Credentials Page](https://console.developers.google.com/apis/credentials) | Google OAuth 2.0 credentials (clientId, clientSecret) |
 | [PCM](https://nestservices.google.com/partnerconnections) | Partner Connections Manager - Allows you to manage which Nest devices are connected to a Device Access project.  This is the same page you initially used to grant access to your Nest devices in Step 5.1  |
 | [GPC Dashboard](https://console.cloud.google.com/home/dashboard) | Google Cloud Platform (GPC) dashboard displays the cloud project you created in Step 3.0. This is where you can find the projectId for the nestdeviceaccess.cfg file. |
+| [GPC Pub/Sub](https://console.cloud.google.com/cloudpubsub/subscription) | Google Cloud Platform (GPC) - Pub/Sub dashboard displays event message subscriptions for your nest device access project. You can also view messages being queued from events here. |
 
 -------------------------
 | [Step 1.0 - Register for Device Access &#10097; &#10097; &#10097;](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-1.0---Register-for-Device-Access#step-10---register-for-device-access) |
