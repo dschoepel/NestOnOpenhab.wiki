@@ -11,3 +11,6 @@
   - [Step 5.2](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-52---get-an-access-token) - Get an access token
   - [Step 5.3](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-53---complete-authorization---make-a-device-list-call) - Complete Authorization
 - [Step 6.0](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-6.0---Subscribe-To-Events#step-60---subscribe-to-events) - Subscribe to Events
+  - [Step 6.1](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-6.0---Subscribe-To-Events#step-61---create-a-pull-subscription) - Create a pull subscription
+  - [Step 6.2](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-6.0---Subscribe-To-Events#step-62---update-nestdeviceaccesscfg-file) - Update nestdeviceaccess.cfg file
+
