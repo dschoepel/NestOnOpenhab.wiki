@@ -25,11 +25,8 @@ The command to be executed is described on the Device Access-> Quick Start Guide
 |4. Execute the `gcloud pubsub subscriptions create` command. | &#9726; Paste the `gcloud pubsub subscriptions create` command you built in step 1 into the terminal. <br> &#9726; Press Enter to execute the command and create the subscription. <br> ![GPC Shell - Execute Command](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-3.png) |
 |5. Initiate events. | To initiate events for the first time once the Pub/Sub subscription has been created, make a call to list your devices as a one-time trigger.  Events for all structures and devices will publish after this API call: <br> ![Initiate Events](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-4.png) <br> &#9726; This is the same command you executed in Step 5.3; you will need your project id and authorization token to build this command.  <br> &#9726; You can execute this command from the Google Cloud shell terminal. |
 
-
-
-
-
-
+Now that you have created a subscription, the following **Link:** [Google Cloud Platform - Pub/Sub](https://console.cloud.google.com/cloudpubsub/subscription) will take you to a list of your Pub/Sub subscriptions: &nbsp;  <br>
+![Google Cloud - Pub/Sub Subscriptions](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-5.png)
 
 #### Binding configuration parameter: subscriptionId, pubsubProjectId ####
 The subscriptionId and pubsubProjectId are used in the binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg)).
