@@ -11,7 +11,7 @@ Events are an optional feature of the Smart Device Management (SDM) API. They ca
 
 ### Step 6.1 - Create a pull subscription ###
 
-A pull subscription is where the **NestDeviceAccess** binding watches for and pulls queued nest device events (messages); which are then updated in openHab.  For example a thermostat temperature change, motion detected on a camera, or doorbell chime.  
+A pull subscription is where the **NestDeviceAccess** binding watches for and pulls queued nest device events (messages); which are then updated in openHab.  For example; a thermostat temperature change, motion detected on a camera, or doorbell chime.  
 
 There are a couple ways to set up a subscription; we will take a somewhat modified approach so that you can see how you can do this from the Google Cloud Platform Dashboard.
 
