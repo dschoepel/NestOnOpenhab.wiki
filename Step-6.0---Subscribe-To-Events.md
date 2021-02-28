@@ -91,12 +91,15 @@ pubsubProjectId=
 #### &#10103; Name and save the file. ####
 &#9726; Paste the code into your editor.
 <br> &#9726; Save the file as `nestdeviceaccess.cfg`; you can decide where, eventually you will need to place this in the **services** folder (`/etc/openhab2/services/`) of your openHAB 2 system.
+<br> ![Paste Configuration Code Into Editor](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-nestdeviceaccess-file-1.png)
 
 #### &#10104; Update the file with your parameters and save the file. ####
-&#9726; Paste each of your parameters into the file based on the appropriate name; see screen shot below:
-<br> ![Paste Configuration Code Into Editor]()
-<br> 
-
+&#9726; Paste each of your parameters into the file based on the appropriate name; see screen shot below.
+<br> &#9726; Re-save your file.
+<br> &#9726; Copy your file to the `/etc/openhab2/services/` folder on your openHAB 2 system.  This folder may also be visible on your Windows/Mac as a mapped drive called openHAB-conf with a **services** subfolder.
+<br> ![Paste Configuration Code Into Editor](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-nestdeviceaccess-file-2.png)
+ 
+#### &#10105; Install the binding in the openHAB-addons folder. ####
 
 
 -------------------------
