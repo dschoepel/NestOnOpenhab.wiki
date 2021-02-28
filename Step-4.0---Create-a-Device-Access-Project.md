@@ -15,7 +15,7 @@ Return to the [Device Access Console](https://console.nest.google.com/device-acc
 #### Binding configuration parameter: projectId, clientId ####
 The Project ID and OAuth client ID are used in the binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg))
 
-Make note of this ID, it is used in OAuth and SDM API calls. It is specific to your Device Access project which can be found on the [Device Access Console](https://console.nest.google.com/device-access/project-list) for the project.
+Make note of the **Project ID**, it is used in OAuth and SDM API calls. It is specific to your Device Access project which can be found on the [Device Access Console](https://console.nest.google.com/device-access/project-list) for the project.
 
 -------------------------
 
