@@ -28,6 +28,8 @@ The command to be executed is described on the Device Access-> Quick Start Guide
 &#128077; Now that you have created/activated event messages for your subscription, the following **Link:** [Google Cloud Platform - Pub/Sub](https://console.cloud.google.com/cloudpubsub/subscription) will take you to a list of your Pub/Sub subscriptions: &nbsp;  <br>
 ![Google Cloud - Pub/Sub Subscriptions](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-5.png)
 
+`Add screen shots and update screen shots to show where the Subscriptioon id and pubsub project are found.....`
+
 #### Binding configuration parameter: subscriptionId, pubsubProjectId ####
 The subscriptionId and pubsubProjectId are used in the binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg)).
 
