@@ -115,7 +115,7 @@ Given that The Nest Device Access binding is under development and has not yet b
 ### Finale ###
 Feel free to let me know if these instructions were helpful.
 
-My intent is to improve/keep this information up to-date.  Constructive feedback is always welcome and can be provided on openHab's Community forum for this @ [Google Nest Device Access Console now available](https://community.openhab.org/t/google-nest-device-access-console-now-available/105404/185).
+My intent is to improve/keep this information up to-date.  Constructive feedback is always welcome and can be provided on openHab's Community forum @ [Google Nest Device Access Console now available](https://community.openhab.org/t/google-nest-device-access-console-now-available/105404/185).
 
 -------------------------
 
