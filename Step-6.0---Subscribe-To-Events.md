@@ -104,6 +104,14 @@ pubsubProjectId=
  
 #### &#10105; Install the binding in the openHAB-addons folder. ####
 
+Given that The Nest Device Access binding is under development and has not yet been ported to openHAB V3:
+1. You will need to refer to the openHAB Community Topic - [Google Nest Device Access Console now available](https://community.openhab.org/t/google-nest-device-access-console-now-available/105404/185) for the details and the location of the latest version of the `.jar` file
+2. You will need to download this file and save it in the openHAB-addons folder (`/usr/share/openhab2/addons/`)
+<br> &#9726; The latest version, as of this writing, was posted on 17-Nov-2020 by Brian Higginbotham at this [Link](https://drive.google.com/file/d/18Wio6l7A8iKPnZiEMHGqDZVmNCPK4W43/view)
+<br> &#9726; You can find the documentation for this binding on Brian's GitHub page titled [NestDeviceAccess Binding](https://github.com/bhigg-code/openhab-addons/tree/2.5.x/bundles/org.openhab.binding.nestdeviceaccess#nestdeviceaccess-binding)
+<br> &#9726; _Please be sure to thank Brian for his work on this binding and provide feedback so he can continue to improve it_
+3. Once the file is saved to the `addons` folder on your openHAB 2 system, it will be recognized and loaded.  If all is working as expected you should be able to see your Nest Devices are showing up in the Paper UI "Inbox". 
+
 
 -------------------------
 
