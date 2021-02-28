@@ -112,6 +112,10 @@ Given that The Nest Device Access binding is under development and has not yet b
 <br> &#9726; _Please be sure to thank Brian for his work on this binding and provide feedback so he can continue to improve it_
 3. Once the file is saved to the `addons` folder on your openHAB 2 system, it will be recognized and loaded.  If all is working as expected you should be able to see your Nest Devices are showing up in the Paper UI "Inbox". 
 
+### Finale ###
+Feel free to let me know if these instructions were helpful.
+
+My intent is to improve/keep this information up to-date.  Constructive feedback is always welcome and can be provided on openHab's Community forum for this @ [Google Nest Device Access Console now available](https://community.openhab.org/t/google-nest-device-access-console-now-available/105404/185).
 
 -------------------------
 
