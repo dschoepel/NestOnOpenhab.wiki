@@ -26,9 +26,10 @@ The command to be executed is described on the Device Access-> Quick Start Guide
 |5. Initiate events. | To initiate events for the first time once the Pub/Sub subscription has been created, make a call to list your devices as a one-time trigger.  Events for all structures and devices will publish after this API call: <br> ![Initiate Events](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-4.png) <br> &#9726; **Note:** _Depending on how long it took you to get to this step (tokens are valid for 1 hour) you may need to refresh your access token._   <br> &#9726; This is the same command you executed in [Step 5.3](https://github.com/dschoepel/NestOnOpenhab/wiki/Step-5.0---Authorize-an-Account#step-53---complete-authorization---make-a-device-list-call); you will need your project id and authorization token to build this command.  <br> &#9726; You can execute this command from the Google Cloud shell terminal. |
 
 &#128077; Now that you have created/activated event messages for your subscription, the following **Link:** [Google Cloud Platform - Pub/Sub](https://console.cloud.google.com/cloudpubsub/subscription) will take you to a list of your Pub/Sub subscriptions: &nbsp;  <br>
+#### Binding configuration parameter: subscriptionId ####
 ![Google Cloud - Pub/Sub Subscriptions](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-5.png)
-
-`Add screen shots and update screen shots to show where the Subscriptioon id and pubsub project are found.....`
+#### Binding configuration parameter: pubsubProjectId ####
+![Google Cloud - Pub/Sub Subscriptions](https://github.com/dschoepel/NestOnOpenhab/blob/main/doc/create-subscription-6.png)
 
 #### Binding configuration parameter: subscriptionId, pubsubProjectId ####
 The subscriptionId and pubsubProjectId are used in the binding configuration file ([nestdeviceaccess.cfg](https://github.com/bhigg-code/openhab-addons/blob/2.5.x/bundles/org.openhab.binding.nestdeviceaccess/cfg/nestdeviceaccess.cfg)).
