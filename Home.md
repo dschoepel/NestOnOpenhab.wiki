@@ -29,8 +29,8 @@ Information on migrating your Nest account can be found here - [FAQs about accou
 - Provide feedback about your experience on the openHab Community forum for this [Topic](https://community.openhab.org/t/google-nest-device-access-console-now-available/105404)
 - Basic understanding of Linux command line interface (CLI)
   - Access and ability to execute commands on your system 
-  - Setting up the SDM API requires you to execute Curl commands to retrieve/refresh authorization keys and tokens
-  - You will want to execute Curl commands to test access to your enabled devices and view their settings
+  - Setting up the SDM API requires you to execute commands to retrieve/refresh authorization keys and tokens
+  - You may want to execute Curl commands to test access to your enabled devices and view their settings
 
 ## Step-By Step
 
