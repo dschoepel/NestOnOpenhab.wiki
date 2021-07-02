@@ -36,7 +36,7 @@ Information on migrating your Nest account can be found here - [FAQs about accou
 
 The majority of this content is consolidated from the Google sites that walk you through the SDM setup steps to enable the API. These instructions will follow Google's outline and will hopefully remove some of the head scratching I went through trying to complete each step.
 
-The configuration for NestDeviceAccess binding holds a number of parameters/settings that are needed to in order to discover and communicate with your Nest devices.  These parameters are stored in a file called `nestdeviceaccess.cfg` and placed in the services folder in your openHAB system.  The table below lists those parameters and identifies which of the steps below explain how to set up/determine that information.
+The configuration for NestDeviceAccess binding holds a number of parameters/settings that are needed to in order to discover and communicate with your Nest devices.  These parameters are stored in the Nest SDM Account thing.  The table below lists those parameters and identifies which of the steps below explain how to set up/determine that information.
 
 **Nest Device Access Configuration File Settings (nestdeviceaccess.cfg)**
 | Parameter | Description | Step    |
